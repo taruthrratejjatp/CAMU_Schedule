@@ -96,51 +96,6 @@ Publish the website in the LocalHost.
                 <td colspan="4">FREE SLOT</td>
             </tr>
         </table>
-
-        <br><br>
-
-        <table class="table table-hover table-bordered">
-            <tr class="bg-info">
-                <th>S. No.</th>
-                <th>Subject Code</th>
-                <th>Subject Name</th>
-            </tr>
-            <tr>
-                <td align="center">1.</td>
-                <td align="center">19AI414</td>
-                <td align="center">Fundamentals of Web Application Development (FWAD)</td>
-            </tr>
-            <tr>
-                <td align="center">3.</td>
-                <td align="center">19AI301</td>
-                <td align="center">Python Programming (PY)</td>
-            </tr>
-            <tr>
-                <td align="center">2.</td>
-                <td align="center">19CS305</td>
-                <td align="center">Computer Architure (CA)</td>
-            </tr>
-            <tr>
-                <td align="center">4.</td>
-                <td align="center">19CS547</td>
-                <td align="center">Fundamentals Of Cryptocurrency (FCC)</td>
-            </tr>
-            <tr>
-                <td align="center">5.</td>
-                <td align="center">19MA201</td>
-                <td align="center">Calculus and Matrix Algebra (CAL)</td>
-            </tr>
-            <tr>
-                <td align="center">6.</td>
-                <td align="center">19EY78</td>
-                <td align="center">Career Development Skills (CDS)</td>
-            </tr>
-            <tr>
-                <td align="center">6.</td>
-                <td align="center">19EE305</td>
-                <td align="center">Basic Electrical Electronic And Measurement Engineering (BEEE)</td>
-            </tr>
-        </table>
     </div>
 </body>
 </html>
